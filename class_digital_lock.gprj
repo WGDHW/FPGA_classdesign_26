@@ -1,0 +1,26 @@
+<?xml version="1" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW1N-9C" pn="GW1N-UV9EQ144C6/I5">gw1n9c-024</Device>
+    <FileList>
+        <File path="src/counter.v" type="file.verilog" enable="1"/>
+        <File path="src/edge_detect.v" type="file.verilog" enable="1"/>
+        <File path="src/freq_div.v" type="file.verilog" enable="1"/>
+        <File path="src/key_db.v" type="file.verilog" enable="1"/>
+        <File path="src/keypad_scan.v" type="file.verilog" enable="1"/>
+        <File path="src/mux_4x4.v" type="file.verilog" enable="1"/>
+        <File path="src/password_lock_demo.v" type="file.verilog" enable="1"/>
+        <File path="src/password_lock_top.v" type="file.verilog" enable="1"/>
+        <File path="src/pwm_ctrl.v" type="file.verilog" enable="1"/>
+        <File path="src/seg_ctrl.v" type="file.verilog" enable="1"/>
+        <File path="src/seg_ctrl_6.v" type="file.verilog" enable="1"/>
+        <File path="src/seg_decode.v" type="file.verilog" enable="1"/>
+        <File path="src/shift_reg.v" type="file.verilog" enable="1"/>
+        <File path="src/spi_flash_ctrl.v" type="file.verilog" enable="1"/>
+        <File path="src/uart_rx.v" type="file.verilog" enable="1"/>
+        <File path="src/uart_tx.v" type="file.verilog" enable="1"/>
+        <File path="src/class_digital_lock.cst" type="file.cst" enable="1"/>
+    </FileList>
+</Project>
